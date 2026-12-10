@@ -70,9 +70,12 @@
         <div class="narrow">
             <h2 class="section-title" id="message-title">Send me a message</h2>
             <p class="form-intro">Messages come straight to my inbox. I usually reply within a couple of days.</p>
-            <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company" class="contact-form">
-                <input type="hidden" name="form-name" value="contact">
-                <p class="hp" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+            <form method="POST" action="https://api.web3forms.com/submit" class="contact-form">
+                <input type="hidden" name="access_key" value="3ec1ddcb-11c5-4d58-9f2a-2bf31ee40f11">
+                <input type="hidden" name="subject" value="New message from dylanstefanisko.com">
+                <input type="hidden" name="from_name" value="dylanstefanisko.com">
+                <input type="hidden" name="redirect" value="https://www.dylanstefanisko.com/thanks.html">
+                <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off">
                 <div class="field-row">
                     <p class="field">
                         <label for="f-name">Name</label>

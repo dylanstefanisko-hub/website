@@ -561,3 +561,297 @@ p { margin: 0 0 1em; }
 .cs-points li:last-child { border-bottom: 1px solid var(--line); }
 .cs-points strong { display: block; }
 @media (max-width: 700px) { .cs-split { grid-template-columns: 1fr; } }
+
+/* Earlier work */
+
+/* Extra testimonials */
+.quote-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
+.quote-card { margin: 0; }
+.quote-card blockquote { margin: 0 0 1rem; font-size: 1.02rem; line-height: 1.6; }
+.quote-card figcaption { color: var(--muted); font-size: .92rem; }
+.quote-card figcaption strong { color: var(--ink); display: block; }
+@media (max-width: 760px) { .quote-row { grid-template-columns: 1fr; gap: 1.75rem; } }
+
+.figure--narrow { max-width: 22rem; }
+.figure--medium { max-width: 28rem; }
+
+/* ==========================================================================
+   Refinement pass: quieter, lighter, closer to the resume.
+   Bold is kept for names and titles; section labels are small tracked caps;
+   images are smaller and calmer. These rules override the ones above.
+   ========================================================================== */
+
+body { font-size: 16px; }
+
+/* small tracked-caps labels, like the resume's section headings */
+.section-title,
+.cs-section > h2,
+.cs-sub-h {
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--ink);
+}
+.section-title { margin-bottom: 1.5rem; }
+.cs-section > h2 { margin-bottom: 1rem; }
+.cs-sub-h { margin: 2.25rem 0 .7rem; }
+
+/* headlines */
+.hero h1,
+.about h1,
+.thanks h1 { font-size: clamp(1.7rem, 3.6vw, 2.2rem); font-weight: 700; letter-spacing: -.01em; }
+.cs-hero h1 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); font-weight: 700; letter-spacing: -.01em; }
+.hero-lede { font-size: 1.05rem; }
+.cs-summary { font-size: 1.05rem; }
+.cs-intro { font-size: 1rem; }
+.skill h3 { font-size: 1rem; font-weight: 700; }
+.about h2 { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+
+/* case study banners on the homepage: shorter, lighter type */
+.cs-banner { min-height: clamp(150px, 17vw, 215px); padding-top: 2rem; padding-bottom: 2rem; }
+.cs-text h3 { font-size: clamp(1.5rem, 3.4vw, 2.2rem); font-weight: 700; letter-spacing: -.01em; text-shadow: 0 1px 3px rgba(0, 0, 0, .4); }
+.cs-company { font-size: 1rem; font-weight: 400; letter-spacing: .02em; }
+.cs-sub { font-size: 1rem; }
+@media (hover: hover) {
+    .cs-banner:hover { min-height: clamp(210px, 24vw, 300px); }
+}
+
+/* case study headers: pale tints instead of loud gradients */
+.cs-hero { padding-top: 3.25rem; }
+.cs-hero--rms    { background: linear-gradient(130deg, #e6f4f3 0%, #f1ebf5 100%); }
+.cs-hero--caf    { background: linear-gradient(130deg, #fbeee3 20%, #f6f3d8 100%); }
+.cs-hero--abbott { background: linear-gradient(130deg, #e9f1f7 0%, #eff4f7 55%, #fbf4dc 100%); }
+.cs-meta { max-width: 40rem; }
+.cs-meta dt { font-size: .7rem; letter-spacing: .14em; }
+.cs-meta dd { font-weight: 700; font-size: .95rem; }
+
+.cs-hero-img { margin: 2.25rem 0 0; max-width: 38rem; transform: translateY(2rem); }
+.cs-hero-img img { border-radius: 8px; box-shadow: none; border: 1px solid rgba(0, 0, 0, .1); background: var(--surface); }
+
+/* stats row */
+.cs-stats { padding: 4.25rem 0 2.25rem; }
+.cs-hero--abbott + .cs-stats { padding-top: 2.5rem; }
+.cs-stats li { border-left: 2px solid var(--ink); padding-left: .9rem; }
+.cs-stats strong { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; }
+.cs-stats span { font-size: .85rem; }
+.cs-source { grid-column: 1 / -1; margin: 1.25rem 0 0; font-size: .8rem; color: var(--muted); }
+
+/* the stats row is a <ul> inside .wrap; keep the source line under it */
+.cs-stats .wrap { display: block; }
+
+/* sidebar and sections */
+.cs-aside { font-size: .9rem; }
+.cs-aside nav a { font-weight: 400; }
+.cs-section { padding-bottom: 2.5rem; margin-bottom: 2.5rem; }
+
+/* steps */
+.cs-step { padding-left: 3rem; }
+.cs-step::before { width: 2rem; height: 2rem; font-size: .75rem; font-weight: 700; color: var(--ink); border: 1px solid var(--ink); }
+.cs-step::after { left: 1rem; top: 2.4rem; }
+.cs-step h3 { font-size: 1.05rem; font-weight: 700; margin-top: .25rem; }
+
+/* figures: smaller, quieter */
+.figure { max-width: 36rem; }
+.figure img { border-radius: 6px; }
+.figure a { display: block; cursor: zoom-in; }
+.figure figcaption { font-size: .82rem; }
+.figure-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.figure-pair .figure { margin-top: 0; max-width: none; }
+@media (max-width: 640px) { .figure-pair { grid-template-columns: 1fr; } }
+
+/* results: plain numbers, no boxes */
+.cs-results { gap: 1.5rem 2rem; }
+.cs-results li { background: none; border: 0; border-radius: 0; padding: 0; }
+.cs-results strong { font-size: 1.5rem; font-weight: 700; color: var(--ink); }
+.cs-results span { font-size: .88rem; }
+.cs-note-top { margin-top: 1.5rem; font-size: .92rem; color: var(--muted); }
+
+/* quotes */
+.cs-pullquote blockquote { font-size: 1.05rem; font-weight: 400; line-height: 1.65; border-left: 2px solid var(--ink); }
+.cs-pullquote figcaption { font-size: .9rem; }
+.cs-pullquote figcaption strong { font-weight: 700; }
+.testimonial blockquote, .quote-block blockquote { font-size: 1.1rem; }
+
+/* ==========================================================================
+   Second refinement: no sidebar, one reading column, quieter details.
+   ========================================================================== */
+
+body { line-height: 1.65; }
+
+/* case study body: a single left-aligned column that lines up with the header */
+.cs-body { padding-top: 3rem; }
+.cs-body .wrap { display: block; }
+.cs-main { max-width: 40rem; }
+
+/* tools live with the other facts in the header */
+.cs-meta-tools { grid-column: 1 / -1; }
+.cs-meta-tools dd { font-weight: 400; font-size: .92rem; color: #3d3d3d; }
+
+/* smaller images */
+.cs-hero-img { max-width: 32rem; }
+.figure { max-width: 28rem; }
+.figure-pair { max-width: 36rem; }
+
+/* steps: small numerals instead of circles and a connecting line */
+.cs-step { padding: 0 0 2.5rem 0; }
+.cs-step::before {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    border: 0;
+    border-radius: 0;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    color: var(--muted);
+    margin: 0 0 .1rem;
+}
+.cs-step::after { display: none; }
+.cs-step h3 { margin-top: 0; }
+
+/* numbers in regular weight read finer at this size */
+.cs-stats strong,
+.cs-results strong { font-weight: 400; }
+.cs-stats strong { font-size: clamp(1.7rem, 3.4vw, 2.3rem); }
+.cs-stats li { border-left-width: 1px; }
+.cs-results strong { font-size: 1.7rem; }
+
+/* Abbott role: two plain columns instead of boxed cards */
+.cs-split { gap: 2rem; }
+.cs-split > div { background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: .9rem 0 0; }
+.cs-split h3 { font-size: .8rem; letter-spacing: .14em; color: var(--ink); }
+.cs-split li { font-size: .95rem; }
+
+/* spacing between sections */
+.cs-section { padding-bottom: 3rem; margin-bottom: 3rem; }
+
+/* ==========================================================================
+   Third refinement: hanging labels in a grid, headings in Archivo.
+   Section labels sit in a left column and the text beside them, the same
+   structure as the resume. Fills the page width without a sidebar.
+   ========================================================================== */
+
+.cs-main { max-width: none; }
+.cs-section {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 41rem);
+    column-gap: 3rem;
+    align-items: start;
+}
+.cs-section > h2 { grid-column: 1; margin: .3rem 0 0; }
+.cs-section > *:not(h2) { grid-column: 2; }
+
+@media (max-width: 860px) {
+    .cs-section { grid-template-columns: minmax(0, 1fr); }
+    .cs-section > h2 { margin: 0 0 1rem; }
+    .cs-section > *:not(h2) { grid-column: 1; }
+}
+
+/* headings share the resume's typeface */
+.hero h1, .about h1, .thanks h1, .cs-hero h1,
+.cs-step h3, .cs-text h3, .skill h3, .logo {
+    font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+.cs-step h3 { font-size: 1.1rem; letter-spacing: -.005em; }
+.skill h3 { font-size: 1.02rem; }
+
+/* the "current role" note gets its own space */
+.cs-note {
+    margin: 2.5rem 0 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    font-size: .88rem;
+    line-height: 1.6;
+    max-width: 32rem;
+}
+
+.cs-section .cs-points { padding-left: 0; margin-top: 0; }
+
+/* ==========================================================================
+   Exhibits: screenshots are gathered at the end of each case study and
+   shown in uniform frames so rough captures read as one set.
+   ========================================================================== */
+
+.cs-hero { padding-bottom: 3rem; }
+.cs-hero + .cs-stats { padding-top: 2.5rem; }
+.cs-hero--abbott { padding-bottom: 3rem; }
+
+.exhibit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; margin-top: 1.5rem; }
+.exhibit { margin: 0; }
+.exhibit a {
+    display: block;
+    aspect-ratio: 4 / 3;
+    padding: .7rem;
+    background: #ecebe6;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    cursor: zoom-in;
+    transition: background .2s ease;
+}
+.exhibit a[target] { cursor: pointer; }
+.exhibit a:hover, .exhibit a:focus-visible { background: #e4e2dc; }
+.exhibit img { width: 100%; height: 100%; object-fit: contain; border-radius: 0; }
+.exhibit figcaption { margin-top: .65rem; font-size: .82rem; line-height: 1.5; color: var(--muted); }
+.exhibit figcaption b {
+    display: block;
+    margin-bottom: .15rem;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ink);
+}
+@media (max-width: 640px) { .exhibit-grid { grid-template-columns: 1fr; } }
+
+/* lightbox */
+.lightbox {
+    position: fixed; inset: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: center;
+    padding: 2rem;
+    background: rgba(20, 20, 20, .86);
+    cursor: zoom-out;
+}
+.lightbox img { max-width: min(100%, 1400px); max-height: 100%; object-fit: contain; border-radius: 4px; background: #fff; }
+
+/* Exhibits as an index: one row per image, so any number of items sits evenly. */
+.exhibit-grid { display: block; margin-top: 1.25rem; border-bottom: 1px solid var(--line); }
+.exhibit {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+    padding: 1.1rem 0;
+    border-top: 1px solid var(--line);
+}
+.exhibit a { padding: .5rem; }
+.exhibit figcaption { margin-top: 0; padding-top: .15rem; font-size: .88rem; }
+.exhibit figcaption b { margin-bottom: .3rem; }
+@media (max-width: 640px) {
+    .exhibit { grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; }
+    .exhibit a { padding: .35rem; }
+}
+
+/* larger exhibit thumbnails */
+.exhibit { grid-template-columns: 19rem minmax(0, 1fr); gap: 1.75rem; padding: 1.4rem 0; }
+.exhibit a { padding: .6rem; }
+@media (max-width: 640px) {
+    .exhibit { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+    .exhibit a { padding: .5rem; }
+}
+
+
+/* final tweaks: taller homepage banners, Catchafire link color, larger numbers */
+.cs-banner { min-height: clamp(185px, 21.5vw, 265px); padding-top: 2.4rem; padding-bottom: 2.4rem; }
+@media (hover: hover) {
+    .cs-banner:hover { min-height: clamp(245px, 29vw, 360px); }
+}
+#cs-caf .cs-cta { color: #f0a040; }          /* the orange in the banner image */
+.cs-stats strong { font-size: clamp(2.2rem, 4.6vw, 3.1rem); }
+.cs-stats span { font-size: .92rem; }
+.cs-results strong { font-size: 2.3rem; }
+.cs-results span { font-size: .95rem; }
+
+/* three result cards in one even row on wide screens */
+@media (min-width: 861px) { .cs-section .cs-results.cs-results--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

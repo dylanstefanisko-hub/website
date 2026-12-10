@@ -27,3 +27,23 @@
         });
     });
 })();
+
+// Exhibit images open in a simple lightbox. Without JavaScript they open as plain links.
+document.addEventListener('click', function (e) {
+    var link = e.target.closest ? e.target.closest('.exhibit a') : null;
+    if (!link || link.target === '_blank') return;
+    e.preventDefault();
+    var box = document.createElement('div');
+    box.className = 'lightbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-label', 'Enlarged image');
+    var img = document.createElement('img');
+    img.src = link.getAttribute('href');
+    img.alt = (link.querySelector('img') || {}).alt || '';
+    box.appendChild(img);
+    function close() { box.remove(); document.removeEventListener('keydown', onKey); }
+    function onKey(ev) { if (ev.key === 'Escape') close(); }
+    box.addEventListener('click', close);
+    document.addEventListener('keydown', onKey);
+    document.body.appendChild(box);
+});
