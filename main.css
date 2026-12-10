@@ -363,36 +363,12 @@ p { margin: 0 0 1em; }
     .about { padding: 3rem 0; }
 }
 
-/* ---------- Contact form ---------- */
-.contact-form-section { padding: 4rem 0 4.5rem; border-top: 1px solid var(--line); background: var(--surface); margin-top: 4.5rem; }
-.form-intro { color: var(--muted); margin-bottom: 1.75rem; }
-.contact-form .field { margin: 0 0 1.25rem; }
-.contact-form .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.25rem; }
-.contact-form label { display: block; font-weight: 700; font-size: .9rem; margin-bottom: .35rem; }
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    font: inherit;
-    color: var(--ink);
-    background: var(--bg);
-    border: 1px solid #cfccc5;
-    border-radius: 10px;
-    padding: .7em .85em;
-}
-.contact-form textarea { resize: vertical; min-height: 9rem; }
-.contact-form input:focus,
-.contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
-.contact-form button { cursor: pointer; font-family: inherit; }
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-@media (max-width: 560px) { .contact-form .field-row { grid-template-columns: 1fr; } }
+/* ---------- Contact ---------- */
+.mail-line { margin-top: 1.25rem; color: var(--muted); font-size: .95rem; }
+.mail-line:empty { display: none; }
 
 .about { padding-bottom: 0; }
 
-/* Thank-you page */
-.thanks { padding: 6rem 0; text-align: center; }
-.thanks h1 { font-size: 2.2rem; font-weight: 900; }
-.thanks p { color: var(--muted); }
-.thanks .btn-row { justify-content: center; margin-top: 1.5rem; }
 
 /* ==========================================================================
    Case study pages (shared template)
@@ -599,8 +575,7 @@ body { font-size: 16px; }
 
 /* headlines */
 .hero h1,
-.about h1,
-.thanks h1 { font-size: clamp(1.7rem, 3.6vw, 2.2rem); font-weight: 700; letter-spacing: -.01em; }
+.about h1 { font-size: clamp(1.7rem, 3.6vw, 2.2rem); font-weight: 700; letter-spacing: -.01em; }
 .cs-hero h1 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); font-weight: 700; letter-spacing: -.01em; }
 .hero-lede { font-size: 1.05rem; }
 .cs-summary { font-size: 1.05rem; }
@@ -750,7 +725,7 @@ body { line-height: 1.65; }
 }
 
 /* headings share the resume's typeface */
-.hero h1, .about h1, .thanks h1, .cs-hero h1,
+.hero h1, .about h1, .cs-hero h1,
 .cs-step h3, .cs-text h3, .skill h3, .logo {
     font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
 }

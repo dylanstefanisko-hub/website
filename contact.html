@@ -59,42 +59,14 @@
             <p>Lifecycle and email, content and video, search (SEO, AEO, GEO), demand generation, and CRM-driven growth.</p>
 
             <div class="btn-row">
-                <a href="#message" class="btn btn-primary">Send me a message</a>
+                <a href="contact" class="btn btn-primary" data-mail data-user="dylan.s" data-domain="outlook.com">Email me</a>
                 <a href="https://www.linkedin.com/in/dylan-stefanisko" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
                 <a href="documents/Dylan_Stefanisko_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Resume (PDF)</a>
             </div>
+            <p class="mail-line">Prefer to copy it? <span data-mail-text data-user="dylan.s" data-domain="outlook.com"></span></p>
         </div>
     </div>
 
-    <!-- Contact form: handled by Netlify Forms. Your email address never appears on the page. -->
-    <section class="contact-form-section" id="message" aria-labelledby="message-title">
-        <div class="narrow">
-            <h2 class="section-title" id="message-title">Send me a message</h2>
-            <p class="form-intro">Messages come straight to my inbox. I usually reply within a couple of days.</p>
-            <form method="POST" action="https://api.web3forms.com/submit" class="contact-form">
-                <input type="hidden" name="access_key" value="3ec1ddcb-11c5-4d58-9f2a-2bf31ee40f11">
-                <input type="hidden" name="subject" value="New message from dylanstefanisko.com">
-                <input type="hidden" name="from_name" value="dylanstefanisko.com">
-                <input type="hidden" name="redirect" value="https://www.dylanstefanisko.com/thanks">
-                <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off">
-                <div class="field-row">
-                    <p class="field">
-                        <label for="f-name">Name</label>
-                        <input id="f-name" type="text" name="name" autocomplete="name" required>
-                    </p>
-                    <p class="field">
-                        <label for="f-email">Email</label>
-                        <input id="f-email" type="email" name="email" autocomplete="email" required>
-                    </p>
-                </div>
-                <p class="field">
-                    <label for="f-message">Message</label>
-                    <textarea id="f-message" name="message" rows="6" required></textarea>
-                </p>
-                <button type="submit" class="btn btn-primary">Send message</button>
-            </form>
-        </div>
-    </section>
 </main>
 
 <footer class="site-footer">

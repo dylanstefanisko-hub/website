@@ -9,6 +9,27 @@
     } catch (e) { /* leave the address as is */ }
 })();
 
+// Visitor stats (GoatCounter: free, cookie-free). To switch on, put your GoatCounter site code between the
+// quotes below, e.g. 'dylanstefanisko' for dylanstefanisko.goatcounter.com. Left empty, nothing loads.
+(function () {
+    var code = 'dylanstefanisko';
+    if (!code || location.protocol === 'file:' || /^(localhost|127\.|\[::1\])/.test(location.hostname)) return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://gc.zgo.at/count.js';
+    s.setAttribute('data-goatcounter', 'https://' + code + '.goatcounter.com/count');
+    document.head.appendChild(s);
+})();
+
+// Email links: the address is assembled here so it never sits in the page source as plain text.
+// To change the address, edit data-user and data-domain on the links in index.html and contact.html.
+document.querySelectorAll('[data-mail]').forEach(function (a) {
+    a.href = 'mailto:' + a.dataset.user + '@' + a.dataset.domain + '?subject=' + encodeURIComponent('Hello from dylanstefanisko.com');
+});
+document.querySelectorAll('[data-mail-text]').forEach(function (el) {
+    el.textContent = el.dataset.user + '@' + el.dataset.domain;
+});
+
 // Work dropdown: opens on hover with a mouse, on click or tap otherwise.
 (function () {
     var canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
