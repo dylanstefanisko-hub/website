@@ -1,3 +1,14 @@
+// Show clean addresses: /abbott instead of /abbott.html, and / instead of /index.html.
+// (Static hosting can't redirect, so this tidies the address bar when someone arrives on an old .html link.)
+(function () {
+    if (location.protocol === 'file:') return;
+    try {
+        var path = location.pathname;
+        var clean = path.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+        if (clean !== path) history.replaceState(null, '', clean + location.search + location.hash);
+    } catch (e) { /* leave the address as is */ }
+})();
+
 // Work dropdown: opens on hover with a mouse, on click or tap otherwise.
 (function () {
     var canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
