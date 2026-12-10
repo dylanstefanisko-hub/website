@@ -41,7 +41,7 @@
 
 // Exhibit images open in a simple lightbox. Without JavaScript they open as plain links.
 document.addEventListener('click', function (e) {
-    var link = e.target.closest ? e.target.closest('.exhibit a') : null;
+    var link = e.target.closest ? e.target.closest('.exhibit a, .flow-shot') : null;
     if (!link || link.target === '_blank') return;
     e.preventDefault();
     var box = document.createElement('div');

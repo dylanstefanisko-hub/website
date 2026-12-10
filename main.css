@@ -858,3 +858,18 @@ body { line-height: 1.65; }
 
 /* RMS header gets its own tint (sage, from the mushroom artwork) so it reads apart from Abbott's */
 .cs-hero--rms { background: linear-gradient(130deg, #d9ebdd 0%, #ecf3e6 100%); }
+
+/* the system at a glance: the four stages in order, each with a real example */
+.cs-section > .flow { grid-column: 1 / -1; list-style: none; margin: 1.75rem 0 2.25rem; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; }
+.cs-section .flow-step { position: relative; margin: 0; padding: 0; }
+.flow-step:not(:last-child)::after { content: "\2192"; position: absolute; top: 5.3rem; right: -1.55rem; width: 1.3rem; text-align: center; color: var(--muted); font-size: 1.1rem; }
+.flow-label { display: block; margin-bottom: .55rem; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.flow-shot { display: block; aspect-ratio: 4 / 3; box-sizing: border-box; padding: .4rem; background: #ecebe6; border: 1px solid var(--line); }
+.flow-shot:hover, .flow-shot:focus-visible { background: #e4e2dc; }
+.flow-shot img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 0; }
+.flow-step p { margin: .65rem 0 0; font-size: .85rem; line-height: 1.5; color: var(--muted); }
+@media (max-width: 860px) {
+    .cs-section > .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .flow-step::after { display: none; }
+}
+@media (max-width: 520px) { .cs-section > .flow { grid-template-columns: minmax(0, 1fr); } }
