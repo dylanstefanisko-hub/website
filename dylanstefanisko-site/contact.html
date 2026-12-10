@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About &amp; Contact | Dylan Stefanisko</title>
+    <meta name="description" content="About Dylan Stefanisko, a Bay Area digital marketer, and how to get in touch.">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <script src="nav.js" defer></script>
+    <link rel="canonical" href="https://www.dylanstefanisko.com/contact">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="wrap">
+        <a href="/" class="logo">Dylan Stefanisko</a>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li>
+                    <details class="nav-drop">
+                        <summary>Work</summary>
+                        <ul class="drop-menu">
+                            <li><a href="abbott">Global Web &amp; Content Strategy<span>Abbott Diabetes Care</span></a></li>
+                            <li><a href="growth-system-case-study">0 &rarr; $167K Growth System<span>Redwood Mushroom Supply</span></a></li>
+                            <li><a href="demand-generation-case-study">Lifecycle &amp; Demand Gen<span>Catchafire</span></a></li>
+                            <li class="drop-all"><a href="/#work">All case studies</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a href="documents/Dylan_Stefanisko_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+                <li><a href="contact" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="about">
+    <div class="narrow">
+        <div>
+            <p class="eyebrow">About</p>
+            <h1>I'm Dylan.</h1>
+            <p>I build marketing systems that turn attention into revenue, connecting acquisition, content, conversion, and retention so results compound over time.</p>
+            <p>Right now I oversee global web content for 60 markets and run an omnichannel content strategy initiative at Abbott Diabetes Care. At Redwood Mushroom Supply, I co-built the growth engine from scratch: $167K in revenue and 1,800+ orders in about 20 months. Before that, at Catchafire, I developed inbound and event-driven pipeline through lifecycle programs and automation.</p>
+
+            <h2>How I work</h2>
+            <ul>
+                <li>Systems over one-off campaigns</li>
+                <li>Full funnel, always</li>
+                <li>Test fast, keep what works</li>
+                <li>Use automation and AI to scale execution</li>
+                <li>Prioritize conversion over vanity metrics</li>
+            </ul>
+
+            <h2>Focus</h2>
+            <p>Lifecycle and email, content and video, search (SEO, AEO, GEO), demand generation, and CRM-driven growth.</p>
+
+            <div class="btn-row">
+                <a href="#message" class="btn btn-primary">Send me a message</a>
+                <a href="https://www.linkedin.com/in/dylan-stefanisko" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="documents/Dylan_Stefanisko_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Resume (PDF)</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact form: handled by Netlify Forms. Your email address never appears on the page. -->
+    <section class="contact-form-section" id="message" aria-labelledby="message-title">
+        <div class="narrow">
+            <h2 class="section-title" id="message-title">Send me a message</h2>
+            <p class="form-intro">Messages come straight to my inbox. I usually reply within a couple of days.</p>
+            <form method="POST" action="https://api.web3forms.com/submit" class="contact-form">
+                <input type="hidden" name="access_key" value="3ec1ddcb-11c5-4d58-9f2a-2bf31ee40f11">
+                <input type="hidden" name="subject" value="New message from dylanstefanisko.com">
+                <input type="hidden" name="from_name" value="dylanstefanisko.com">
+                <input type="hidden" name="redirect" value="https://www.dylanstefanisko.com/thanks">
+                <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off">
+                <div class="field-row">
+                    <p class="field">
+                        <label for="f-name">Name</label>
+                        <input id="f-name" type="text" name="name" autocomplete="name" required>
+                    </p>
+                    <p class="field">
+                        <label for="f-email">Email</label>
+                        <input id="f-email" type="email" name="email" autocomplete="email" required>
+                    </p>
+                </div>
+                <p class="field">
+                    <label for="f-message">Message</label>
+                    <textarea id="f-message" name="message" rows="6" required></textarea>
+                </p>
+                <button type="submit" class="btn btn-primary">Send message</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="abbott">Abbott</a></li>
+            <li><a href="growth-system-case-study">Redwood Mushroom Supply</a></li>
+            <li><a href="demand-generation-case-study">Catchafire</a></li>
+            <li><a href="documents/Dylan_Stefanisko_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+            <li><a href="contact">Contact</a></li>
+        </ul>
+        <p>Based in the San Francisco Bay Area.</p>
+        <p>&copy; 2027 Dylan Stefanisko</p>
+    </div>
+</footer>
+
+</body>
+</html>
