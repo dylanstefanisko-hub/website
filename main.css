@@ -855,3 +855,6 @@ body { line-height: 1.65; }
 
 /* three result cards in one even row on wide screens */
 @media (min-width: 861px) { .cs-section .cs-results.cs-results--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* RMS header gets its own tint (sage, from the mushroom artwork) so it reads apart from Abbott's */
+.cs-hero--rms { background: linear-gradient(130deg, #d9ebdd 0%, #ecf3e6 100%); }
